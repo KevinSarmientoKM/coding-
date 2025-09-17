@@ -1,0 +1,226 @@
+*{ box-sizing: border-box;}
+            
+body{
+    max-width: 1500px;
+    margin: 0 auto;
+    font-family: 'Montserrat', sans-serif;
+    padding: 0 1em;
+}            
+
+body > *, section > *{
+    padding: 1em;
+}
+
+section{
+    padding: 0;
+}
+
+.clearfix::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+
+header{
+    background: #0033a1;
+}
+
+header img{
+    float: left;
+}
+
+header nav{
+    float: right;
+}
+
+header nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li{
+    float: left;
+    background: orange;
+    width: 3em;
+    height: 3em;
+    margin-right: 1em;
+    text-align: center;
+    line-height: 3em;
+}
+
+footer{
+    background: rgb(154, 228, 154); 
+    text-align: center
+}
+/*GESTIONE TECNICA SPRITE*/
+.sprite ul li{
+
+    display: inline-block;
+    list-style: none;
+    width: 54px;
+    height: 54px;
+    margin-right: 10px;
+    background-image: url(immagini-tim/setcompleto.png);
+}
+.sprite ul li:nth-child(1){ /*primo li del footer*/
+background-position: 0 0;
+}
+.sprite ul li:nth-child(2){ /*seconda li del footer*/
+    background-position:  -54px  0;
+}
+.sprite ul li:nth-child(3){ /*terza li del footer*/
+        background-position: -108px 0;
+}
+.sprite ul li:nth-child(4){ /*quarta li del footer*/
+    background-position: -162px 0;
+}
+.sprite ul li:nth-child(5){ /*quinta li del footer*/
+    background-position:  -216px 0;
+}
+
+.sprite ul li:nth-child(1):hover{ /*primo li del footer*/
+    background-position: 0 -54px;
+    transition:1s;
+    }
+.sprite ul li:nth-child(2):hover{ /*primo li del footer*/
+background-position: -54px -54px;
+transition:1s;
+}
+.sprite ul li:nth-child(3):hover{ /*primo li del footer*/
+background-position: -108px -54px;
+transition:1s;
+}
+.sprite ul li:nth-child(4):hover{ /*primo li del footer*/
+background-position: -162px -54px;
+transition:1s;
+}
+.sprite ul li:nth-child(5):hover{ /*primo li del footer*/
+background-position: -216px -54px;
+transition:1s;
+}
+/*FINE GESTIONE TECNICA SPRITE*/
+
+
+#main{ 
+    background: #ccc;
+    margin:1em 0;
+}
+
+aside.aside1{ 
+    background: antiquewhite
+}
+
+
+
+
+/*GESTIONE TECNICA SPRITE CON OBJECTFIX*/
+.object ul {/*per metterli in riga le immagini sul BOX  1*/
+    margin: 0;
+    padding: 0;
+}
+.object ul li{
+    display:inline-block;
+    margin-right: 8px;
+}
+.object ul li img{ /*primo immagine*/
+    object-fit:none ;
+    width: 54px;
+    height:54px ;
+    object-position: 0 0;
+}
+.object ul li:nth-child(2) img{/*seconda immagine*/
+    width: 54px;
+    object-position: -54px 0;
+}
+.object ul li:nth-child(3) img{/*terza immagine*/
+    width: 54px;
+    object-position: -108px 0;
+}
+.object ul li:nth-child(4) img{/*quarta immagine*/
+    width: 54px;
+    object-position: -162px 0;
+}
+.object ul li:nth-child(5) img{/*quinta immagine*/
+    width: 54px;
+    object-position: -216px 0;
+}
+.object ul li :hover{/*hover prima immagine*/
+    object-position:0 -54px ;
+    transition:1s;
+}
+.object ul li:nth-child(2) img:hover{/*seconda immagine*/
+    transition:1s;
+    object-position:-54px -54px ;
+}
+.object ul li:nth-child(3) img:hover{/*terza immagine*/
+    transition:1s;
+    object-position: -108px -54px;
+}
+.object ul li:nth-child(4) img:hover{/*quarta immagine*/
+    transition:1s;
+    object-position: -162px -54px;
+}
+.object ul li:nth-child(5) img:hover{/*quinta immagine*/
+    transition:1s;
+    object-position: -216px -54px;
+}
+
+/*FINE GESTIONE TECNICA SPRITE CON OBJECTFIX*/
+aside.aside2{ 
+    background: pink;
+    margin:1em 0;
+}
+
+img{
+    max-width: 100%
+}
+
+@media screen and (min-width:768px)
+{
+
+    aside.aside1{
+        float: left;
+        width: 49%;
+    }
+
+    aside.aside2{
+        float: right;
+        width: 49%;
+        margin-top: 0;
+    }
+
+    footer{
+        clear: both;
+    }
+}
+
+@media screen and (min-width:1024px)
+{
+
+    section{
+        width: 75% /*900*/;
+        float: left;
+    }
+
+    header{
+        margin-bottom: 1em;
+    }
+
+    #main{
+        float: right;
+        width: 64.667%;
+        margin: 0 1%;
+        min-height: 500px;
+    }
+
+    aside.aside1{
+        width: 33.33333333333333%;
+        min-height: 500px;
+    }
+
+    aside.aside2{
+        width: 25%;
+        min-height: 500px;
+    } 
+}

@@ -1,0 +1,168 @@
+*{
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body{margin:0;}
+
+h1{ /*titolo*/
+    background-color:#e8514e ;
+    text-align: center;
+    color: #fff;
+    width: 100%;
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+
+main{
+    margin: 0 auto;
+    max-width: 1000px;
+    
+}
+
+
+
+nav ul{
+    list-style: none;
+    margin: 0 auto;
+    padding: 0;
+}
+
+nav ul ul{
+    left: 0;
+    position: absolute;
+    width: 100%;
+    display: none;
+    width: 100%;
+    top: 100%;
+    
+}
+
+
+
+nav ul li{
+    float: left;
+    width: 20%;
+    text-align: center;
+    margin: 0;
+    line-height: 40px;
+    color: #2d57a4;
+    padding: 0;
+    background-color:#f7d100;
+    position: relative;
+    display: inline-block;
+
+}
+nav ul li:hover{
+    background-color: #2d57a4;
+    
+}
+
+
+nav ul li:hover ul{
+    background-color: #2d57a4;
+    display: block;
+    position: absolute;
+    color: #fff;
+
+}
+
+
+nav ul li a{ 
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    text-align: center;
+    display: block;
+    transition: 0.3s;
+
+}
+
+nav ul li a:hover  {
+    background-color:#2d57a4;
+    color: #fff;
+}
+nav ul li:hover > a{ /*mentre sei sul sottomenu colora di bianco il testo sopra*/
+    color:#fff
+}
+
+nav ul ul li{ /*vocisottomenu*/
+    position:relative;
+    float: none;
+    width: 100%;
+    text-transform: lowercase;
+    text-align: center;
+    font-size: .7em;
+    background-color: #5071af;
+    color: #fff;
+}
+
+nav ul ul li:hover > a{ 
+    background-color:#2d57a4;
+    
+}
+
+
+nav ul ul a{
+    color: #fff;
+    text-transform: capitalize;
+    padding: 1px;
+    
+}
+
+nav ul li:hover ul ul{ 
+    display: none; 
+
+}
+
+nav ul ul li:hover >ul{
+    display:block;  
+}
+
+nav ul ul ul { /*per affiancarlo a coding days*/
+    left: 100%;
+    top: 0;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+h2{
+    text-align: left;
+    
+}
+
+
+p{
+    text-align: justify;
+
+}
+
+#banner img{
+    width:100%;
+    margin: 0;
+
+}

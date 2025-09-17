@@ -1,0 +1,19 @@
+
+h2#indovina{text-align:center;margin-bottom: 50px;}
+input{
+    margin: 15px 10px;
+}
+
+button{
+    margin: 10px 10px;
+}
+
+#result{display:none}
+#success{display:none}
+.riquadro{
+    min-height: auto;
+    min-width: 800px;
+    border:1px solid black;
+    padding:20px;
+    background-color:#ccc;
+}

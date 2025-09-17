@@ -1,0 +1,328 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+    width:100%;
+}
+main{ /*sfondo*/
+    background-image: url(immagini/background/back10.jpg);
+    
+}
+nav{
+    background-color: black;
+    height: 50px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 100px;
+}
+nav ul{
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    margin: 0 auto;
+}
+
+nav ul ul{
+    display: none;
+    left: 0;
+    top: 100%;
+    position: absolute;
+    width: 100%;
+}
+nav ul :hover li  {
+    background-color: #fff;
+    color: black;
+}
+nav ul li{
+    width: 20%;
+    text-align: center;
+    position: relative;
+    float: left;
+    text-transform: uppercase;
+    background-color: black;
+    top:0;
+}
+nav ul li:hover ul{
+    display: block;
+    background-color: #fff;
+    color: black;
+    border: solid black 2px;
+    }
+nav ul li:hover a{
+    color: black;
+    background-color: #fff;
+    transition: .8s;
+}
+nav ul ul li a:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+
+nav ul li li {
+position: relative;
+float: none;
+width: 100%;
+}
+
+nav ul li a{/*voci menu*/
+display:block;
+color: #fff;
+text-decoration: none;
+padding: 15px 25px;
+font-size: 1.2em;
+border: solid black 3px;
+box-sizing: border-box;
+}
+
+
+nav ul li a:hover{
+    background-color: #fff;
+    color: #000;
+}
+nav ul ul:hover  {
+    background-color: #fff;
+    color:#000;
+}
+
+.content{
+border: #000000 solid 3px;  
+}
+.content #logo{
+    height:250px;
+    padding: 50px;
+    position: absolute;
+    top: 40px;
+    left: 200px;
+}    
+h1{
+    text-align: center;
+    text-transform:capitalize;
+    color: #fff;
+    font-size: 3em;
+    float: right;
+}
+section .content #contenuto{
+    margin: 250px 240px;
+    font-size: .9em;
+    
+
+}
+#contenuto .articolo h2{
+    text-align: left;
+
+}
+#contenuto .articolo{
+    background-color: #fff;
+    height: 380px;
+    border: #000 4px solid;
+line-height: 1.5em;
+}
+.articolo{
+    margin-top: 20px;
+}
+.imgSX{
+    float: left;
+    
+}
+.imgDX{
+    float: right;
+    
+}
+#correlati h3{
+    text-align: center;
+    color: #fff;
+    font-size:  1.9em;
+    margin: 0 350px ;
+}
+#correlati ul {
+    width: 1000px;
+    list-style: none;
+    padding: 5px;
+    display: block;
+    margin:0 280px;
+    line-height: 1.3em;
+    height: 250px;
+}
+#correlati ul li a{
+    text-decoration: none;
+    float: left;
+    border:black 4px solid;
+    width:23.5%;
+    background-color: rgb(223, 223, 17);
+    color:black;
+    line-height: 1.4em;
+    
+}
+
+
+
+
+
+.uno a{
+    background-image: url(immagini/html5.png);
+    margin-right: 20px;
+height: 230px;
+background-repeat: no-repeat;
+
+
+
+}
+.due a {
+    background-image: url(immagini/php.png);
+    height: 230px;
+    background-repeat: no-repeat;
+    margin-right: 20px;
+    
+}
+.tre a {
+background-image: url(immagini/javascript.png);
+height: 228px;
+    background-repeat: no-repeat;
+    margin-right: 15px;
+
+}
+
+.quattro a {
+    background-image: url(immagini/responsive.png);
+    height: 230px;
+    background-repeat: no-repeat;
+    
+}
+#correlati a {
+    color: #000;
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: #000 solid 3px;
+    left:25%;
+}
+section .content  h2{
+    text-align: center;
+    text-transform: uppercase;
+}
+section .content  h3{
+    text-align: center;
+    text-transform:initial;
+}
+#modulo .content{
+    text-align: left;
+    color: #fff;
+    padding: 10px;
+    margin: 0 200px 200px;
+}
+ #modulo .content ul{
+    list-style: none;
+    text-transform: capitalize;
+
+    
+ }
+#modulo .content .uno{
+
+    width: 50%;
+    float: left;
+    
+}
+#modulo .content .due{
+    
+    width: 50%;
+    float: right;
+}
+#modulo ul li input{
+    padding:10px ;
+    border: #000 solid 2px;
+width: 90%;
+background-color: rgba(174, 34, 34, 0.61);
+}
+#modulo ul li textarea{
+    border: #000 solid 3px;
+    width: 95%;
+    height: 100px;
+    background-color: rgba(174, 34, 34, 0.61);
+}
+form  .quattro input{
+    margin-left: 430px;
+    text-align: center;  
+    color: #fff;
+}
+#modulo .quattro .pulsante{
+    width: 20%;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+    border: #fff solid 4px;
+font-size: 1,2em;
+}
+ #sponsor {
+    background-color: #fff;
+    width: 100%;
+    height: 370px;
+
+}
+#sponsor .content h3{
+    text-align: center;
+    font: 1.6em;
+    text-transform: capitalize;
+    
+}
+#sponsor .content ul{
+    width: 1200px;
+    height: 100px;
+    display: inline;
+    list-style: none;
+}
+
+#sponsor .content ul li a{
+    list-style:none;
+    padding: 100px;
+    width:30%;
+    height: 50px;
+    float: left;
+    margin: 50px 20px;
+}
+
+#sponsor .content .partner1{
+    background-image: url(immagini/logo-labfortraining.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    top: 0;
+    left: 0;
+    
+
+}
+#sponsor .content .partner2{
+    background-image: url(immagini/apple.jpg);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    top: 0;
+    left: 0;
+    
+
+}
+#sponsor .content .partner3{
+    background-image: url(immagini/microsoft.jpg);
+    
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    top: 0;
+    left: 0;
+    
+}
+footer{
+    text-align: center;
+    text-transform: capitalize;
+    background-image: url(immagini/background/back7.jpg);
+    color: #fff;
+    text-decoration: none;
+    font-size: larger;
+    height: 300px;
+
+}
